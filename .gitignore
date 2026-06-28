@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+*.key
+
+# Logs
+Logs/*.log
+
+# Large local data artifacts
+Data_Raw/ipl_json/
+Data_Cleaned/deliveries.csv
+
+# Models
+Saved_Models/*.pkl
+Saved_Models/*.joblib
+
+# Local BI temp files
+*.tmp
+~$*
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

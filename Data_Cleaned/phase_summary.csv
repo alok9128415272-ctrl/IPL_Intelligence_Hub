@@ -1,0 +1,49 @@
+phase,batting_team,runs,wickets,balls,run_rate,wickets_per_over
+Death,Chennai Super Kings,10087,422,5661,10.69,0.45
+Death,Deccan Chargers,2539,181,1614,9.44,0.67
+Death,Delhi Capitals,9213,472,5472,10.1,0.52
+Death,Gujarat Lions,921,61,588,9.4,0.62
+Death,Gujarat Titans,2924,142,1597,10.99,0.53
+Death,Kochi Tuskers Kerala,337,29,232,8.72,0.75
+Death,Kolkata Knight Riders,8849,478,5216,10.18,0.55
+Death,Lucknow Super Giants,2779,136,1547,10.78,0.53
+Death,Mumbai Indians,10692,562,6039,10.62,0.56
+Death,Pune Warriors,1360,103,979,8.34,0.63
+Death,Punjab Kings,9417,513,5660,9.98,0.54
+Death,Rajasthan Royals,8260,462,5026,9.86,0.55
+Death,Rising Pune Supergiant,555,32,332,10.03,0.58
+Death,Rising Pune Supergiants,443,24,246,10.8,0.59
+Death,Royal Challengers Bengaluru,10056,497,5613,10.75,0.53
+Death,Sunrisers Hyderabad,7289,429,4381,9.98,0.59
+Middle,Chennai Super Kings,20951,644,15802,7.96,0.24
+Middle,Deccan Chargers,5507,194,4468,7.4,0.26
+Middle,Delhi Capitals,21496,752,16450,7.84,0.27
+Middle,Gujarat Lions,2382,83,1775,8.05,0.28
+Middle,Gujarat Titans,6821,184,4617,8.86,0.24
+Middle,Kochi Tuskers Kerala,884,34,780,6.8,0.26
+Middle,Kolkata Knight Riders,21409,734,16089,7.98,0.27
+Middle,Lucknow Super Giants,6246,211,4324,8.67,0.29
+Middle,Mumbai Indians,23010,774,17230,8.01,0.27
+Middle,Pune Warriors,3103,119,2691,6.92,0.27
+Middle,Punjab Kings,22432,769,16307,8.25,0.28
+Middle,Rajasthan Royals,19906,704,14770,8.09,0.29
+Middle,Rising Pune Supergiant,1130,36,936,7.24,0.23
+Middle,Rising Pune Supergiants,982,28,775,7.6,0.22
+Middle,Royal Challengers Bengaluru,22599,752,16546,8.19,0.27
+Middle,Sunrisers Hyderabad,16656,530,12408,8.05,0.26
+Powerplay,Chennai Super Kings,12562,358,9586,7.86,0.22
+Powerplay,Deccan Chargers,3417,109,2715,7.55,0.24
+Powerplay,Delhi Capitals,13546,473,10135,8.02,0.28
+Powerplay,Gujarat Lions,1559,44,1092,8.57,0.24
+Powerplay,Gujarat Titans,3998,90,2785,8.61,0.19
+Powerplay,Kochi Tuskers Kerala,680,23,509,8.02,0.27
+Powerplay,Kolkata Knight Riders,13388,438,10010,8.02,0.26
+Powerplay,Lucknow Super Giants,3729,106,2606,8.59,0.24
+Powerplay,Mumbai Indians,13939,413,10534,7.94,0.24
+Powerplay,Pune Warriors,1895,76,1628,6.98,0.28
+Powerplay,Punjab Kings,13724,424,10037,8.2,0.25
+Powerplay,Rajasthan Royals,12271,339,9039,8.15,0.23
+Powerplay,Rising Pune Supergiant,785,22,576,8.18,0.23
+Powerplay,Rising Pune Supergiants,638,16,507,7.55,0.19
+Powerplay,Royal Challengers Bengaluru,13677,400,10316,7.95,0.23
+Powerplay,Sunrisers Hyderabad,10695,283,7610,8.43,0.22

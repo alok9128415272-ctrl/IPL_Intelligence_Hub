@@ -1,0 +1,29 @@
+IPL Match Winning Prediction Model
+==================================
+Rows used: 1,243
+Train rows: 932
+Test rows: 311
+Accuracy: 0.534
+ROC AUC: 0.541
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.54      0.61      0.57       159
+           1       0.53      0.45      0.49       152
+
+    accuracy                           0.53       311
+   macro avg       0.53      0.53      0.53       311
+weighted avg       0.53      0.53      0.53       311
+
+
+Sample Predictions:
+                team                    opponent                                                venue toss_decision  team_toss_win  team_historical_win_rate  opponent_historical_win_rate  actual_win  predicted_win_probability
+    Rajasthan Royals Royal Challengers Bengaluru                               Sawai Mansingh Stadium         field              0                  0.547170                      0.490909           0                      0.521
+ Sunrisers Hyderabad              Mumbai Indians                                     Wankhede Stadium         field              0                  0.543210                      0.567901           1                      0.493
+Lucknow Super Giants              Mumbai Indians                            Brabourne Stadium, Mumbai         field              0                  0.600000                      0.563063           1                      0.537
+      Mumbai Indians         Chennai Super Kings                                     Wankhede Stadium         field              0                  0.563218                      0.620000           1                      0.511
+        Punjab Kings     Rising Pune Supergiants Punjab Cricket Association IS Bindra Stadium, Mohali           bat              0                  0.467213                      0.500000           1                      0.494
+
+Beginner note:
+This is a baseline model. In a real team environment, player availability, current season form, pitch report, weather, and playing XI strength would improve prediction quality.

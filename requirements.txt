@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+scikit-learn
+requests
+beautifulsoup4
+schedule
+sqlalchemy
+mysql-connector-python
+python-dotenv
+jupyter
+notebook
+joblib
+xgboost
