@@ -20,6 +20,7 @@ IPL Intelligence Hub converts raw cricket data into business-ready strategy inte
 - Python data engineering
 - Historical Cricsheet IPL data
 - Live cricket API integration templates
+- Live Cricbuzz public-score snapshot ingestion
 - MySQL warehouse design
 - Advanced SQL business analysis
 - Custom player and bowler scoring
@@ -35,6 +36,9 @@ IPL Intelligence Hub converts raw cricket data into business-ready strategy inte
 - Bowling player score records: 577
 - Cleaned CSV layer created
 - Data validation script passed
+- MySQL database loaded and verified
+- Live cricket snapshots fetched and stored
+- Interactive BI dashboard HTML generated
 - Match win probability model trained
 - Saved model created: `Saved_Models/win_probability_model.joblib`
 - Sample prediction script verified
@@ -150,6 +154,18 @@ Start live API refresh after adding `.env` API key:
 
 ```powershell
 python ETL\refresh_live_data.py
+```
+
+Fetch Cricbuzz public live-score snapshot:
+
+```powershell
+python Python_Scripts\fetch_cricbuzz_live.py
+```
+
+Generate interactive BI dashboard:
+
+```powershell
+python Python_Scripts\build_interactive_bi_dashboard.py
 ```
 
 ## MySQL

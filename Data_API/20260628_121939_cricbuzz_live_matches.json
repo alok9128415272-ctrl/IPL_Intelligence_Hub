@@ -1,0 +1,385 @@
+{
+  "source": "https://www.cricbuzz.com/cricket-match/live-scores",
+  "fetched_at_utc": "2026-06-28T12:19:39.099658+00:00",
+  "record_count": 54,
+  "matches": [
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "150986",
+      "title": "Ire Vs Ind 2Nd T20I India Tour Of Ireland 2026",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/150986/ire-vs-ind-2nd-t20i-india-tour-of-ireland-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "129574",
+      "title": "Nz Vs Eng 3Rd Test New Zealand Tour Of England 2026",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/129574/nz-vs-eng-3rd-test-new-zealand-tour-of-england-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "158016",
+      "title": "Ban Vs Zim One Off Test Bangladesh Tour Of Zimbabwe 2026",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/158016/ban-vs-zim-one-off-test-bangladesh-tour-of-zimbabwe-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "122005",
+      "title": "Banw Vs Rsaw 29Th Match Group A Icc Womens T20 World Cup 2026",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/122005/banw-vs-rsaw-29th-match-group-a-icc-womens-t20-world-cup-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "152416",
+      "title": "Sl Vs Wi 1St Test Sri Lanka Tour Of West Indies 2026",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/152416/sl-vs-wi-1st-test-sri-lanka-tour-of-west-indies-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "161549",
+      "title": "Bahamas vs Belize, 9th Match - Complete",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/161549/bhm-vs-blz-9th-match-icc-mens-t20-world-cup-americas-sub-regional-qualifier-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "161560",
+      "title": "Ber Vs Brazil 10Th Match Icc Mens T20 World Cup Americas Sub Regional Qualifier 2026",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/161560/ber-vs-brazil-10th-match-icc-mens-t20-world-cup-americas-sub-regional-qualifier-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "162224",
+      "title": "Hun Vs Aut 1St T20I Austria Tour Of Hungary 2026",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/162224/hun-vs-aut-1st-t20i-austria-tour-of-hungary-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "162235",
+      "title": "Hungary vs Austria, 2nd T20I - Upcoming Match",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/162235/hun-vs-aut-2nd-t20i-austria-tour-of-hungary",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "162246",
+      "title": "Hungary vs Austria, 3rd T20I - Upcoming Match",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/162246/hun-vs-aut-3rd-t20i-austria-tour-of-hungary",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "161645",
+      "title": "Czech Republic vs Serbia, 3rd Match - CZE Won",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/161645/cze-vs-srb-3rd-match-central-europe-cup-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "161656",
+      "title": "Serbia vs Luxembourg, 4th Match - LUX Won",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/161656/srb-vs-lux-4th-match-central-europe-cup-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "161667",
+      "title": "Czech Republic vs Luxembourg, 5th Match - Upcoming Match",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/161667/cze-vs-lux-5th-match-central-europe-cup-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "161678",
+      "title": "Czech Republic vs Serbia, 6th Match - Upcoming Match",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/161678/cze-vs-srb-6th-match-central-europe-cup-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "150718",
+      "title": "MI New York vs Los Angeles Knight Riders, 12th Match - MINY Won",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/150718/miny-vs-lakr-12th-match-major-league-cricket-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "150729",
+      "title": "Texas Super Kings vs Washington Freedom, 13th Match - Complete",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/150729/tsk-vs-waf-13th-match-major-league-cricket-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "150734",
+      "title": "Los Angeles Knight Riders vs Seattle Orcas, 14th Match - Preview",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/150734/lakr-vs-sor-14th-match-major-league-cricket-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "150745",
+      "title": "San Francisco Unicorns vs Washington Freedom, 15th Match - Preview",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/150745/sfu-vs-waf-15th-match-major-league-cricket-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "159060",
+      "title": "Derbyshire vs Yorkshire, 63rd Match - Upcoming Match",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/159060/derby-vs-yorks-63rd-match-t20-blast-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "159078",
+      "title": "Middlesex vs Durham, 64th Match - Upcoming Match",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/159078/mdx-vs-dur-64th-match-t20-blast-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "159100",
+      "title": "Leicestershire vs Nottinghamshire, 66th Match - Upcoming Match",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/159100/leic-vs-notts-66th-match-t20-blast-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "159122",
+      "title": "Worcestershire vs Somerset, 67th Match - Upcoming Match",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/159122/worcs-vs-som-67th-match-t20-blast-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "159089",
+      "title": "Kent vs Hampshire, 65th Match - Preview",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/159089/kent-vs-ham-65th-match-t20-blast-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "162514",
+      "title": "Palamuru Strikers vs Ranga Reddy Risers, 13th Match - Complete",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/162514/pmsk-vs-rrr-13th-match-tg20-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "162525",
+      "title": "Kndm Vs Wgw 14Th Match Tg20 2026",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/162525/kndm-vs-wgw-14th-match-tg20-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "162536",
+      "title": "Anurag Nalgonda Knights vs Palamuru Strikers, 15th Match - Upcoming Match",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/162536/angk-vs-pmsk-15th-match-tg20-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "160963",
+      "title": "Shivamogga Yodhas vs Kalyani Bengaluru Blasters, 13th Match - KBB Won",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/160963/smy-vs-kbb-13th-match-ksca-t20-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "160974",
+      "title": "Mysore Warriors vs Gulbarga Mystics, 14th Match - Complete",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/160974/mw-vs-gbm-14th-match-ksca-t20-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "160985",
+      "title": "Smy Vs Ckm 15Th Match Maharaja Trophy Ksca T20 2026",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/160985/smy-vs-ckm-15th-match-maharaja-trophy-ksca-t20-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "160996",
+      "title": "Gulbarga Mystics vs Hubli Tigers, 16th Match - Upcoming Match",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/160996/gbm-vs-ht-16th-match-ksca-t20-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "156680",
+      "title": "Inda Vs Sla 1St Unofficial Test India A Tour Of Sri Lanka 2026",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/156680/inda-vs-sla-1st-unofficial-test-india-a-tour-of-sri-lanka-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "121978",
+      "title": "Pakistan Women vs Netherlands Women, 26th Match, Group A - PAKW Won",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/121978/pakw-vs-nedw-26th-match-group-a-icc-womens-t20-world-cup",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "121983",
+      "title": "West Indies Women vs Ireland Women, 27th Match, Group B - Complete",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/121983/wiw-vs-irew-27th-match-group-b-icc-womens-t20-world-cup",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "121994",
+      "title": "New Zealand Women vs England Women, 28th Match, Group B - Complete",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/121994/nzw-vs-engw-28th-match-group-b-icc-womens-t20-world-cup",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "122011",
+      "title": "Australia Women vs India Women, 30th Match, Group A - Preview",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/122011/ausw-vs-indw-30th-match-group-a-icc-womens-t20-world-cup",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "157542",
+      "title": "Essex Women vs The Blaze Women, 31st Match - Upcoming Match",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/157542/esw-vs-tbw-31st-match-womens-t20-blast-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "157553",
+      "title": "Lancashire Women vs Warwickshire Women, 32nd Match - Preview",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/157553/lsw-vs-wsw-32nd-match-womens-t20-blast-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "157564",
+      "title": "Somerset Women vs Surrey Women, 33rd Match - Upcoming Match",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/157564/stw-vs-srw-33rd-match-womens-t20-blast-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "157575",
+      "title": "Hampshire Women vs Durham Women, 34th Match - Upcoming Match",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/157575/hsw-vs-durw-34th-match-womens-t20-blast-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.087341+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "155144",
+      "title": "England A Women vs India A Women, Unofficial 1st ODI - Upcoming Match",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/155144/engaw-vs-indwa-unofficial-1st-odi-india-a-women-tour-of-england-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "161978",
+      "title": "Serbia Women vs Bulgaria Women, 3rd T20I - Complete",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/161978/srbw-vs-bgrw-3rd-t20i-serbia-women-tour-of-bulgaria-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "161982",
+      "title": "Bulgaria Women vs Serbia Women, 4th T20I - Preview",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/161982/bgrw-vs-srbw-4th-t20i-serbia-women-tour-of-bulgaria-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "160273",
+      "title": "Czech Republic Women vs Norway Women, 3rd Match - CZEW Won",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/160273/czew-vs-noyw-3rd-match-womens-t20i-central-europe-cup",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "160281",
+      "title": "Norway Women vs Luxembourg Women, 4th Match - NOYW Won",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/160281/noyw-vs-luxw-4th-match-womens-t20i-central-europe-cup",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "160292",
+      "title": "Luxw Vs Czew 5Th Match Womens T20I Central Europe Cup 2026",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/160292/luxw-vs-czew-5th-match-womens-t20i-central-europe-cup-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "160303",
+      "title": "Czech Republic Women vs Norway Women, 6th Match - Upcoming Match",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/160303/czew-vs-noyw-6th-match-womens-t20i-central-europe-cup",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "161993",
+      "title": "Denmark Women vs Switzerland Women, 1st T20I - DENW Won",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/161993/denw-vs-suiw-1st-t20i-switzerland-women-tour-of-denmark-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "162004",
+      "title": "Denmark Women vs Switzerland Women, 2nd T20I - SUIW Won",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/162004/denw-vs-suiw-2nd-t20i-switzerland-women-tour-of-denmark-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "162009",
+      "title": "Denmark Women vs Switzerland Women, 3rd T20I - Upcoming Match",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/162009/denw-vs-suiw-3rd-t20i-switzerland-women-tour-of-denmark-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "162015",
+      "title": "Denmark Women vs Switzerland Women, 4th T20I - Upcoming Match",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/162015/denw-vs-suiw-4th-t20i-switzerland-women-tour-of-denmark-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "157851",
+      "title": "Gloucestershire Women vs Derbyshire Women, 25th Match - GSW Won",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/157851/gsw-vs-dbw-25th-match-womens-t20-blast-league-two-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "157807",
+      "title": "Worcestershire Women vs Sussex Women, 28th Match - Preview",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/157807/wsw-vs-sxw-28th-match-womens-t20-blast-league-two-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "157829",
+      "title": "Leicestershire Women vs Glamorgan Women, 27th Match - Preview",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/157829/lsw-vs-gmw-27th-match-womens-t20-blast-league-two-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    },
+    {
+      "provider": "cricbuzz_public_page",
+      "provider_match_id": "157840",
+      "title": "Kent Women vs Northamptonshire Women, 26th Match - Preview",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/157840/knw-vs-ntw-26th-match-womens-t20-blast-league-two-2026",
+      "fetched_at_utc": "2026-06-28T12:19:39.088375+00:00"
+    }
+  ]
+}

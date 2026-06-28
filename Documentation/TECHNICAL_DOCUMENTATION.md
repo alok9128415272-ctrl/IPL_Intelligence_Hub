@@ -10,6 +10,8 @@
 | Advanced ML comparison | `ML_Models/train_win_probability_models.py` | Compares Logistic Regression, Decision Tree, and Random Forest |
 | Prediction utility | `Python_Scripts/predict_match_win_probability.py` | Loads saved model and predicts win probability |
 | API client | `Python_Scripts/api_client.py` | Fetches live cricket API data |
+| Cricbuzz live scraper | `Python_Scripts/fetch_cricbuzz_live.py` | Fetches public live score snapshots and loads them to MySQL |
+| Interactive BI builder | `Python_Scripts/build_interactive_bi_dashboard.py` | Generates dashboard HTML and Excel BI workbook |
 | Live scheduler | `ETL/refresh_live_data.py` | Refreshes API snapshots every few minutes |
 | MySQL loader | `ETL/load_cleaned_to_mysql.py` | Loads cleaned CSV files into MySQL |
 | Data validation | `Tests/validate_cleaned_data.py` | Checks important files, columns, and row counts |
@@ -56,6 +58,18 @@ python ETL\load_cleaned_to_mysql.py
 
 ```powershell
 python ETL\refresh_live_data.py
+```
+
+8. Fetch public live-score snapshot:
+
+```powershell
+python Python_Scripts\fetch_cricbuzz_live.py
+```
+
+9. Generate interactive BI dashboard:
+
+```powershell
+python Python_Scripts\build_interactive_bi_dashboard.py
 ```
 
 ## Configuration
