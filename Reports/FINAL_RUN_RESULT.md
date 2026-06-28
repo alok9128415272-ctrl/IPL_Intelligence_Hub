@@ -19,6 +19,7 @@ Run status: completed successfully.
 | Live cricket data fetch | Passed |
 | Live data loaded to MySQL | Passed |
 | Interactive BI dashboard | Generated |
+| Dynamic web dashboard | Running at http://127.0.0.1:8050 |
 | Git repository | Clean |
 
 ## Generated Dataset Summary
@@ -164,6 +165,32 @@ The HTML dashboard contains:
 - Phase run rate leaders
 - Matches by season
 - Executive KPI summary
+
+## Dynamic Dashboard App Result
+
+A real dynamic Dash web application was created and started.
+
+Run command:
+
+```powershell
+python Dashboard_App\app.py
+```
+
+Browser URL:
+
+```text
+http://127.0.0.1:8050
+```
+
+Dynamic features:
+
+- Reload CSV data button
+- Fetch live cricket button
+- Executive tab with season/team filters
+- Player tab with minimum match slider and player search
+- Team Strategy tab with team selector
+- Prediction tab with input controls and model probability output
+- Live tab with searchable/sortable live cricket table
 
 ## Generated Reports
 

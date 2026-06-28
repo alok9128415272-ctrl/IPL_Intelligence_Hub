@@ -168,6 +168,29 @@ Generate interactive BI dashboard:
 python Python_Scripts\build_interactive_bi_dashboard.py
 ```
 
+Run dynamic web dashboard:
+
+```powershell
+python Dashboard_App\app.py
+```
+
+Open:
+
+```text
+http://127.0.0.1:8050
+```
+
+Dynamic dashboard features:
+
+- season filter
+- team filter
+- player search
+- minimum matches slider
+- team strategy tab
+- live cricket refresh button
+- live records table
+- win probability prediction form
+
 ## MySQL
 
 Run scripts in MySQL Workbench:
